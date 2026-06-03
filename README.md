@@ -10,19 +10,38 @@ Trabalho com infraestrutura self-hosted, automação e IA local aplicada a conte
 
 ---
 
-## Stack principal
+## Redes & Segurança
 
-**Infraestrutura**  
-Proxmox · OPNsense · Tailscale · Docker · aaPanel · Zabbix · Linux Server
+Mikrotik · pfSense · OPNsense · SonicWall · Ubiquiti (UniFi) · ZeroTier · Tailscale · WireGuard  
+VLANs · Wi-Fi segmentado por VLAN · Roteamento estático e dinâmico · DHCP · DNS
 
-**IA Local**  
-llama.cpp · llama-swap · whisper.cpp · Intel Arc A770 · SYCL/oneAPI · GGUF · OpenAI-compatible APIs
+## Virtualização & Homelab
 
-**Desenvolvimento**  
-Laravel · PHP · MySQL · Nginx · Vite · n8n · Evolution API
+Proxmox VE · Proxmox Backup Server · VMware · Hyper-V  
+GPU Passthrough (VFIO/IOMMU) · Intel Arc A770 · SYCL/oneAPI
 
-**Automação**  
-WhatsApp Bots · Agentes de IA · Pipelines de voz (STT em português) · Webhooks
+## Servidores & SO
+
+Windows Server · Active Directory · Linux Server (Ubuntu, Debian)  
+Docker · Docker Compose · Portainer
+
+## Painéis & Self-Hosted
+
+aaPanel · EasyPanel · HestiaCP · CyberPanel · Webmin · CasaOS  
+Jellyfin · Deluge · Kasm Workspaces
+
+## IA Local
+
+llama.cpp · llama-swap · whisper.cpp (PT-BR) · GGUF · OpenAI-compatible APIs  
+Open WebUI · n8n · Evolution API
+
+## Monitoramento
+
+Zabbix · métricas customizadas de GPU (Arc A770)
+
+## Desenvolvimento
+
+Laravel · PHP · MySQL · Nginx · Vite · Webhooks
 
 ---
 
@@ -37,10 +56,10 @@ Inferência local com hot-swap de modelos GGUF via llama-swap, API compatível c
 Intel Arc A770 16GB · Ubuntu Server 24 · SYCL · whisper.cpp (PT-BR)
 
 **Assistente WhatsApp com IA**  
-Roteamento de mensagens por tags (SSH:, SCH:), histórico em MySQL, integração n8n + Evolution API + LLM local.
+Roteamento de mensagens por tags, histórico em MySQL, integração n8n + Evolution API + LLM local.
 
 **Homelab Proxmox**  
-GPU passthrough (VFIO/IOMMU) · OPNsense firewall · VLANs · VPN · monitoramento com Zabbix
+GPU passthrough · OPNsense firewall · VLANs · VPN · PBS para backups · Zabbix
 
 ---
 
@@ -54,5 +73,4 @@ GPU passthrough (VFIO/IOMMU) · OPNsense firewall · VLANs · VPN · monitoramen
 
 ## Contato
 
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=flat&logo=linkedin&logoColor=white)](https://linkedin.com/in/apouaoui)
-[![Email](https://img.shields.io/badge/Email-EA4335?style=flat&logo=gmail&logoColor=white)](mailto:contato@aposistemas.com.br)
+[![WhatsApp](https://img.shields.io/badge/WhatsApp-25D366?style=flat&logo=whatsapp&logoColor=white)](https://wa.me/5569993815711)
